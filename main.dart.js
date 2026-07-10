@@ -65454,12 +65454,12 @@ $0(){A.va(this.b,!1).f9()
 this.a.f.$1(this.c.b)},
 $S:0}
 A.xy.prototype={
-F(a){var s=null,r=A.db(3),q=A.aim("assets/images/image.png",B.d5,B.xG,34,34),p=A.I(a).ok.as
+F(a){var s=null,r=A.db(3),q=A.aim("assets/images/image.webp",B.d5,B.xG,34,34),p=A.I(a).ok.as
 p=p==null?s:p.a2H(B.G,B.bM,-0.55)
 return A.cU(A.b([new A.C3(r,q,s),B.iQ,A.aY(this.c,s,p,s)],t.p),B.a2,B.T,B.bW)}}
 A.I4.prototype={
 F(a){var s=this.c
-return A.aim("assets/images/image.png",B.hB,B.xF,s,s)}}
+return A.aim("assets/images/image.webp",B.hB,B.xF,s,s)}}
 A.qz.prototype={
 F(a){var s=null,r=A.I(a).ok.as
 r=A.af7(s,s,s,s,s,s,s,s,s,B.a_,s,s,B.B6,s,s,s,s,s,r==null?s:r.cS(10),s)

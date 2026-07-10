@@ -4,18 +4,18 @@ const TEMP = 'flutter-temp-cache';
 const CACHE_NAME = 'flutter-app-cache';
 
 const RESOURCES = {"assets/fonts/MaterialIcons-Regular.otf": "40722601b65e1aecd4ea1f0a038bd444",
-"assets/assets/images/image.png": "3c2b42966c0ace6837bab7108c3dc840",
+"assets/assets/images/image.webp": "7bd780ca52529160ba0530cfa94a15a1",
 "assets/assets/AshishTandon.pdf": "f83aa43def7a138e1a6d4cc207bf86f6",
 "assets/NOTICES": "d77078b0f553f2320b48d7e94d05cc64",
-"assets/AssetManifest.json": "2c711608c0d6578cbd11ce8bc004bd4a",
+"assets/AssetManifest.json": "38795dbaf1a53ac6c7743e72caa323eb",
 "assets/FontManifest.json": "7b2a36307916a9721811788013e65289",
-"assets/AssetManifest.bin": "028f20ce410bb60eea2a120837732dc9",
-"assets/AssetManifest.bin.json": "4c80c96026f1fb9229713959b4e3189f",
+"assets/AssetManifest.bin": "6e67c637ef322688f8125f4e52f022ac",
+"assets/AssetManifest.bin.json": "c8c696ccf3195612f38d5bb0f8faa1f1",
 "assets/shaders/ink_sparkle.frag": "ecc85a2e95f5e9f53123dcaf8cb9b6ce",
 "flutter.js": "83d881c1dbb6d6bcd6b42e274605b69c",
-"flutter_bootstrap.js": "c8fcb9eac00535e32d0e838e4edeea15",
-"index.html": "07c0c471eecb231c7ca131eb118a08b1",
-"/": "07c0c471eecb231c7ca131eb118a08b1",
+"flutter_bootstrap.js": "06978b5c7cbf93360b9262db5b6cc393",
+"index.html": "a6f78da5d0cede84f28d270d2b18526b",
+"/": "a6f78da5d0cede84f28d270d2b18526b",
 "icons/Icon-192.png": "b7a00114621160c98e49cedc7e67d7f3",
 "icons/Icon-maskable-192.png": "b7a00114621160c98e49cedc7e67d7f3",
 "icons/Icon-maskable-512.png": "4c121cc3ef8444a5a737278b0fb406b9",
@@ -31,7 +31,7 @@ const RESOURCES = {"assets/fonts/MaterialIcons-Regular.otf": "40722601b65e1aecd4
 "canvaskit/skwasm.wasm": "39dd80367a4e71582d234948adc521c0",
 "manifest.json": "a3859a61507c4beb7f57dda30148dd95",
 "version.json": "009c9e65172e010890f7f65fde438006",
-"main.dart.js": "dd68a454f6e709c12149efed0c4799f8",
+"main.dart.js": "1e54f6f94e9acbbcd3f231e939c9b565",
 "favicon.png": "8289715437cfaddb55273c638c832a60"};
 // The application shell files that are downloaded before a service worker can
 // start.

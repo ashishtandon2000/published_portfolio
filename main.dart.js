@@ -79719,7 +79719,7 @@ A.P1.prototype={
 H(a){var s,r=null,q=B.x.iZ(0.1),p=A.Gd(B.x.iZ(0.3)),o=A.fI(999),n=A.K(a).ok.as
 q=A.fj(r,A.aE("OPEN TO THE RIGHT SWITCH",r,r,n==null?r:n.fw(B.x,10,0.9),r),B.v,r,r,new A.cU(q,r,p,o,r,r,B.ay),r,r,r,B.DJ,r,r,r)
 p=A.K(a).ok.a
-p=A.aE("I build dependable\nmobile products\u2014and the\nservices behind them.",r,r,p==null?r:p.agw(60,1.02,-2.4),r)
+p=A.aE("I build dependable\nmobile products, and the\nservices behind them.",r,r,p==null?r:p.agw(60,1.02,-2.4),r)
 o=A.K(a).ok.y
 o=A.aE("I am Ashish, a software developer working across Flutter, Android delivery, Go product workflows, and integrations that have to behave reliably in production.",r,r,o==null?r:o.fv(B.a4,18),r)
 n=A.K(a).ok.z
